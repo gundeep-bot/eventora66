@@ -10,8 +10,8 @@ const createAdmin = async () => {
   try {
     await connectDB();
     
-    const adminEmail = 'gundeeparora66@gmail.com';
-    const adminPassword = 'Agra@3293';
+    const adminEmail = 'your-admin-email@example.com';
+    const adminPassword = 'your-secure-password';
     
     // Check if admin already exists
     const existingAdmin = await User.findOne({ email: adminEmail });

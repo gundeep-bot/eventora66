@@ -4417,8 +4417,8 @@ const AdminPage = () => {
     setLoginError('');
 
     // Hardcoded admin credentials check
-    const ADMIN_EMAIL = 'gundeeparora66@gmail.com';
-    const ADMIN_PASSWORD = 'Agra@3293';
+    const ADMIN_EMAIL = 'your-admin-email@example.com';
+    const ADMIN_PASSWORD = 'your-secure-password';
 
     if (loginData.email !== ADMIN_EMAIL || loginData.password !== ADMIN_PASSWORD) {
       setLoginError('Invalid admin credentials. Access denied.');

@@ -6,7 +6,7 @@
 - ✅ All hardcoded `localhost:5000` URLs replaced with environment variables
 - ✅ Frontend uses `VITE_API_URL` environment variable
 - ✅ Backend CORS configured for production
-- ✅ Admin credentials hardcoded: `gundeeparora66@gmail.com` / `Agra@3293`
+- ✅ Admin credentials hardcoded: `your-admin-email@example.com` / `your-secure-password`
 
 ### 2. **Files Created**
 - ✅ `DEPLOYMENT_GUIDE.md` - Detailed deployment instructions
@@ -72,7 +72,7 @@ VITE_GOOGLE_CLIENT_ID=818746544645-tik4d3p74emie41cuhtk5tctv4ftnrbr.apps.googleu
 1. **Test Frontend**: Visit your Vercel URL
 2. **Test Backend**: Visit your Render URL (should show API welcome)
 3. **Create Admin**: Use the script or MongoDB Atlas interface
-4. **Test Admin Login**: Use `gundeeparora66@gmail.com` / `Agra@3293`
+4. **Test Admin Login**: Use `your-admin-email@example.com` / `your-secure-password`
 
 ---
 

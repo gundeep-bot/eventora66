@@ -93,8 +93,8 @@
 ```json
 {
   "name": "Admin User",
-  "email": "gundeeparora66@gmail.com",
-  "password": "Agra@3293",
+  "email": "your-admin-email@example.com",
+  "password": "your-secure-password",
   "role": "admin",
   "isVerified": true,
   "provider": "local",
@@ -107,7 +107,7 @@
 **Option B: Create via API (Recommended)**
 
 After backend is deployed, you can create admin user by:
-1. Sign up normally with `gundeeparora66@gmail.com`
+1. Sign up normally with `your-admin-email@example.com`
 2. Then update the user role to `admin` in MongoDB Atlas
 
 ---
@@ -118,7 +118,7 @@ After backend is deployed, you can create admin user by:
 2. ✅ Visit backend URL → Should show API welcome message
 3. ✅ Test user registration
 4. ✅ Test login
-5. ✅ Test admin login: `gundeeparora66@gmail.com` / `Agra@3293`
+5. ✅ Test admin login: `your-admin-email@example.com` / `your-secure-password`
 6. ✅ Test event browsing
 7. ✅ Test booking flow
 
@@ -149,8 +149,8 @@ After backend is deployed, you can create admin user by:
    - Always set them in deployment platform
 
 4. **Admin Access**:
-   - Only `gundeeparora66@gmail.com` can access admin panel
-   - Password: `Agra@3293`
+   - Only `your-admin-email@example.com` can access admin panel
+   - Password: `your-secure-password`
 
 ---
 

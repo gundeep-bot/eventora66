@@ -160,7 +160,7 @@ After deployment, you need to create an admin user in MongoDB:
 ```json
 {
   "name": "Admin User",
-  "email": "gundeeparora66@gmail.com",
+  "email": "your-admin-email@example.com",
   "password": "$2a$10$hashedpassword...", // You'll need to hash the password
   "role": "admin",
   "isVerified": true,

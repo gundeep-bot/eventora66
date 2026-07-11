@@ -160,7 +160,7 @@ You need to create an admin user in your MongoDB database. Choose one method:
 ```json
 {
   "name": "Admin User",
-  "email": "gundeeparora66@gmail.com",
+  "email": "your-admin-email@example.com",
   "password": "$2a$10$rQ8K8K8K8K8K8K8K8K8K8u8K8K8K8K8K8K8K8K8K8K8K8K8K8K",
   "role": "admin",
   "isVerified": true,
@@ -176,10 +176,10 @@ You need to create an admin user in your MongoDB database. Choose one method:
 ### **Method B: Create via API** (Recommended)
 
 1. **Visit your frontend URL** (from Step 3)
-2. **Sign up** with email: `gundeeparora66@gmail.com` and password: `Agra@3293`
+2. **Sign up** with email: `your-admin-email@example.com` and password: `your-secure-password`
 3. **Verify your email** (if email verification is enabled)
 4. **Go to MongoDB Atlas** → Browse Collections → `users` collection
-5. **Find your user document** (with email `gundeeparora66@gmail.com`)
+5. **Find your user document** (with email `your-admin-email@example.com`)
 6. **Click "Edit"** on that document
 7. **Change the `role` field** from `"user"` to `"admin"`
 8. **Click "Update"**
@@ -207,7 +207,7 @@ You need to create an admin user in your MongoDB database. Choose one method:
 
 5. **Test Admin Login**:
    - Go to frontend → Click "Admin Login" link
-   - Login with: `gundeeparora66@gmail.com` / `Agra@3293`
+   - Login with: `your-admin-email@example.com` / `your-secure-password`
    - Should access admin dashboard ✅
 
 6. **Test Event Browsing**:
@@ -268,7 +268,7 @@ After deployment, you'll have:
 
 ### **Admin login not working?**
 - Verify user exists in MongoDB with `role: "admin"`
-- Check email is exactly: `gundeeparora66@gmail.com`
+- Check email is exactly: `your-admin-email@example.com`
 - Try resetting password if needed
 
 ### **MongoDB connection failed?**
